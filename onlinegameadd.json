@@ -1,0 +1,34 @@
+[
+  {
+    "id": "on-1",
+    "name": "Space Runner",
+    "description": "Dodge asteroids and collect stars in space.",
+    "url": "https://play.famobi.com/space-adventure",
+    "icon": "https://img.crazygames.com/games/space-adventure/cover-256x256.png",
+    "category": "arcade"
+  },
+  {
+    "id": "on-2",
+    "name": "2048 Classic",
+    "description": "Slide tiles to reach 2048.",
+    "url": "https://mathiasbynens.be/demo/2048/",
+    "icon": "https://img.crazygames.com/games/2048/cover-256x256.png",
+    "category": "puzzle"
+  },
+  {
+    "id": "on-3",
+    "name": "Slope Ball",
+    "description": "Roll down an endless slope and avoid obstacles.",
+    "url": "https://y8.com/games/slope",
+    "icon": "https://img.crazygames.com/games/slope/cover-256x256.png",
+    "category": "arcade"
+  },
+  {
+    "id": "on-4",
+    "name": "Chess Online",
+    "description": "Play chess in your browser.",
+    "url": "https://www.chess.com/play/online",
+    "icon": "https://img.crazygames.com/games/chess/cover-256x256.png",
+    "category": "strategy"
+  }
+]

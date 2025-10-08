@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LiteArcade — Online Games</title>
+  <meta name="description" content="Browse fast online HTML5 games hosted around the web. Installable PWA.">
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/offlineicon/app-icon-192.svg" sizes="192x192">
+  <link rel="stylesheet" href="/online.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <a class="logo" href="/">LiteArcade</a>
+    </div>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="Search online games..." aria-label="Search games">
+    </div>
+    <div class="actions">
+      <a class="icon-btn" href="/offline.html" aria-label="Offline">📦</a>
+    </div>
+  </header>
+  <nav id="categoryBar" class="category-bar" aria-label="Categories"></nav>
+  <main class="content">
+    <section id="cardsContainer" class="cards" aria-live="polite"></section>
+    <div id="infiniteSentinel" class="sentinel" aria-hidden="true"></div>
+  </main>
+
+  <div id="playerOverlay" class="player-overlay" hidden>
+    <div class="player-chrome">
+      <button id="closePlayer" class="chrome-btn" aria-label="Close">⟵ Back</button>
+      <div class="player-title" id="playerTitle">Loading...</div>
+      <button id="goFullscreen" class="chrome-btn" aria-label="Fullscreen">⛶</button>
+    </div>
+    <div class="player-frame-wrap">
+      <div id="playerLoader" class="loader"></div>
+      <iframe id="gameFrame" title="Game" loading="lazy" sandbox="allow-scripts allow-same-origin allow-pointer-lock allow-orientation-lock allow-forms allow-popups" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <template id="cardTemplate">
+    <article class="card" tabindex="0">
+      <div class="thumb-wrap">
+        <img class="thumb" alt="" loading="lazy">
+        <div class="thumb-badge">Play</div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title"></h3>
+        <p class="card-desc"></p>
+        <div class="card-meta">
+          <span class="card-cat"></span>
+          <span class="card-count" title="Total plays">0</span>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="/pwa-install.js" defer></script>
+  <script src="/online.js" defer></script>
+</body>
+</html>

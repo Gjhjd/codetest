@@ -1,0 +1,18 @@
+[
+  {
+    "id": "off-1",
+    "name": "Retro Snake",
+    "description": "Classic snake game bundled offline.",
+    "url": "/offline-games/snake/index.html",
+    "icon": "/offlineicon/snake.svg",
+    "category": "arcade"
+  },
+  {
+    "id": "off-2",
+    "name": "Minesweeper",
+    "description": "Uncover tiles, avoid mines.",
+    "url": "/offline-games/minesweeper/index.html",
+    "icon": "/offlineicon/mines.svg",
+    "category": "puzzle"
+  }
+]

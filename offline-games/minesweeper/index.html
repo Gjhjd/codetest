@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Minesweeper (Offline)</title><style>
+html,body{margin:0;background:#0b0f14;color:#e6edf3;font-family:system-ui}
+.wrap{max-width:520px;margin:16px auto;padding:8px}
+.grid{display:grid;grid-template-columns:repeat(10,1fr);gap:4px}
+.cell{width:44px;height:44px;background:#121821;border:1px solid #1e2733;display:flex;align-items:center;justify-content:center;border-radius:6px;cursor:pointer;user-select:none}
+.cell.revealed{background:#171f2a}
+.hud{display:flex;justify-content:space-between;margin-bottom:8px}
+button{background:#4aa3ff;border:0;color:#001328;border-radius:6px;padding:6px 10px}
+</style></head><body>
+<div class="wrap">
+  <div class="hud"><div id="status">Mines: 15</div><button id="reset">Reset</button></div>
+  <div id="grid" class="grid"></div>
+</div>
+<script>
+const w=10,h=10,mines=15; let board, revealed, flagged; const grid=document.getElementById('grid');
+function idx(x,y){return y*w+x}
+function neighbors(x,y){const ns=[]; for(let dy=-1;dy<=1;dy++) for(let dx=-1;dx<=1;dx++){ if(dx||dy){const nx=x+dx, ny=y+dy; if(nx>=0&&ny>=0&&nx<w&&ny<h) ns.push({x:nx,y:ny});}} return ns;}
+function setup(){ board=new Array(w*h).fill(0); revealed=new Set(); flagged=new Set(); let placed=0; while(placed<mines){ const x=Math.floor(Math.random()*w), y=Math.floor(Math.random()*h); const i=idx(x,y); if(board[i]===-1) continue; board[i]=-1; for(const n of neighbors(x,y)){ const j=idx(n.x,n.y); if(board[j]!==-1) board[j]++; } placed++; }
+  grid.innerHTML=''; for(let y=0;y<h;y++){ for(let x=0;x<w;x++){ const d=document.createElement('div'); d.className='cell'; d.dataset.x=x; d.dataset.y=y; d.oncontextmenu=(e)=>{e.preventDefault(); toggleFlag(d)}; d.onclick=()=>reveal(d); grid.appendChild(d);} }
+}
+function toggleFlag(d){ const x=+d.dataset.x, y=+d.dataset.y, i=idx(x,y); if(revealed.has(i)) return; if(flagged.has(i)){ flagged.delete(i); d.textContent=''; } else { flagged.add(i); d.textContent='🚩'; } }
+function reveal(d){ const x=+d.dataset.x, y=+d.dataset.y, i=idx(x,y); if(revealed.has(i)||flagged.has(i)) return; const v=board[i]; d.classList.add('revealed'); revealed.add(i); if(v===-1){ d.textContent='💥'; end(false); return; } if(v>0){ d.textContent=v; } else { for(const n of neighbors(x,y)){ const nd=[...grid.children][idx(n.x,n.y)]; if(!revealed.has(idx(n.x,n.y))) reveal(nd); }
+ }
+ if(revealed.size === w*h - mines) end(true);
+}
+function end(win){ for(const c of grid.children){ c.onclick=null; c.oncontextmenu=null; const x=+c.dataset.x, y=+c.dataset.y, i=idx(x,y); if(board[i]===-1) { c.textContent = win? '🚩':'💣'; c.classList.add('revealed'); } }
+  document.getElementById('status').textContent = win? 'You win!':'Game over';
+}
+document.getElementById('reset').onclick=()=>{ document.getElementById('status').textContent='Mines: 15'; setup(); };
+setup();
+</script></body></html>

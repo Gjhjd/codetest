@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>LiteArcade — Fast Online & Offline Games</title>
+  <meta name="description" content="Play fast online and offline HTML5 games. Install as a PWA and enjoy instant play with caching, dark/light themes, and mobile-first design.">
+  <meta name="keywords" content="games, html5 games, offline games, online games, arcade, puzzle, pwa">
+  <meta name="theme-color" content="#0b0f14" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+
+  <link rel="manifest" href="/manifest.json">
+  <link rel="icon" href="/offlineicon/app-icon-192.svg" sizes="192x192">
+  <link rel="apple-touch-icon" href="/offlineicon/app-icon-192.svg">
+
+  <meta property="og:title" content="LiteArcade — Fast Online & Offline Games">
+  <meta property="og:description" content="A tiny, fast gaming portal. Installable PWA with offline play.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="/">
+  <meta property="og:image" content="/offlineicon/app-og.svg">
+
+  <link rel="preload" href="/index.css" as="style">
+  <link rel="preload" href="/index.js" as="script">
+  <link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <header class="app-header">
+    <div class="brand">
+      <button id="menuBtn" aria-label="Open categories" class="icon-btn" title="Categories">☰</button>
+      <a class="logo" href="/">LiteArcade</a>
+    </div>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="Search games..." aria-label="Search games">
+    </div>
+    <div class="actions">
+      <button id="themeToggle" class="icon-btn" title="Toggle theme" aria-label="Toggle theme">🌓</button>
+      <a class="icon-btn" href="/online.html" title="Online games" aria-label="Online games">🌐</a>
+      <a class="icon-btn" href="/offline.html" title="Offline games" aria-label="Offline games">📦</a>
+      <button id="installBtn" class="install-btn" hidden>Install</button>
+    </div>
+  </header>
+
+  <nav id="categoryBar" class="category-bar" aria-label="Categories"></nav>
+
+  <main class="content">
+    <section id="cardsContainer" class="cards" aria-live="polite"></section>
+    <div id="infiniteSentinel" class="sentinel" aria-hidden="true"></div>
+  </main>
+
+  <div id="playerOverlay" class="player-overlay" hidden>
+    <div class="player-chrome">
+      <button id="closePlayer" class="chrome-btn" aria-label="Close">⟵ Back</button>
+      <div class="player-title" id="playerTitle">Loading...</div>
+      <button id="goFullscreen" class="chrome-btn" aria-label="Fullscreen">⛶</button>
+    </div>
+    <div class="player-frame-wrap">
+      <div id="playerLoader" class="loader"></div>
+      <iframe id="gameFrame" title="Game" loading="lazy" sandbox="allow-scripts allow-same-origin allow-pointer-lock allow-orientation-lock allow-forms allow-popups" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <template id="cardTemplate">
+    <article class="card" tabindex="0">
+      <div class="thumb-wrap">
+        <img class="thumb" alt="" loading="lazy">
+        <div class="thumb-badge">Play</div>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title"></h3>
+        <p class="card-desc"></p>
+        <div class="card-meta">
+          <span class="card-cat"></span>
+          <span class="card-count" title="Total plays">0</span>
+        </div>
+      </div>
+    </article>
+  </template>
+
+  <script src="/pwa-install.js" defer></script>
+  <script src="/index.js" defer></script>
+</body>
+</html>

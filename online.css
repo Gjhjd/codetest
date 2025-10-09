@@ -1,0 +1,129 @@
+/* ===========================
+   ONLINE GAMES SPECIFIC STYLES
+   =========================== */
+
+/* Online Game Badge */
+.game-card.online-game {
+    position: relative;
+}
+
+.game-card.online-game::before {
+    content: '🌐';
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(99, 102, 241, 0.9);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    z-index: 1;
+    backdrop-filter: blur(10px);
+}
+
+/* Online Games Container */
+.online-games-container {
+    transition: opacity 0.3s ease;
+}
+
+.online-games-container.loading {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+/* Network Error Message */
+.network-error {
+    background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation: slideDown 0.3s ease;
+}
+
+.network-error::before {
+    content: '⚠️';
+    font-size: 24px;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Loading Skeleton for Online Games */
+.game-card-skeleton {
+    background: var(--card-bg);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border-color);
+}
+
+.skeleton-image {
+    width: 100%;
+    height: 180px;
+    background: linear-gradient(90deg, var(--bg-color) 25%, var(--border-color) 50%, var(--bg-color) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+}
+
+.skeleton-content {
+    padding: 15px;
+}
+
+.skeleton-title {
+    height: 20px;
+    background: linear-gradient(90deg, var(--bg-color) 25%, var(--border-color) 50%, var(--bg-color) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 4px;
+    margin-bottom: 10px;
+}
+
+.skeleton-description {
+    height: 40px;
+    background: linear-gradient(90deg, var(--bg-color) 25%, var(--border-color) 50%, var(--bg-color) 75%);
+    background-size: 200% 100%;
+    animation: shimmer 1.5s infinite;
+    border-radius: 4px;
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: 200% 0;
+    }
+    100% {
+        background-position: -200% 0;
+    }
+}
+
+/* Online Status Indicator on Cards */
+.game-card.online-game .game-card-image {
+    border-bottom: 3px solid var(--primary-color);
+}
+
+/* Special styling for featured online games */
+.game-card.online-game.featured {
+    background: linear-gradient(135deg, rgba(99, 102, 241, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+    border: 2px solid var(--primary-color);
+}
+
+/* Responsive adjustments for online games */
+@media (max-width: 768px) {
+    .game-card.online-game::before {
+        font-size: 12px;
+        padding: 4px 8px;
+        top: 8px;
+        right: 8px;
+    }
+}

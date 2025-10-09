@@ -1,0 +1,66 @@
+[
+  {
+    "id": "1",
+    "name": "Tic Tac Toe",
+    "description": "Classic Tic Tac Toe game - play against computer or friend",
+    "url": "offline-games/tic-tac-toe/index.html",
+    "icon": "offlineicon/tic-tac-toe/icon.png",
+    "category": "strategy"
+  },
+  {
+    "id": "2",
+    "name": "Memory Match",
+    "description": "Flip cards and match pairs to test your memory",
+    "url": "offline-games/memory-match/index.html",
+    "icon": "offlineicon/memory-match/icon.png",
+    "category": "puzzle"
+  },
+  {
+    "id": "3",
+    "name": "Simon Says",
+    "description": "Repeat the pattern of colors and sounds",
+    "url": "offline-games/simon-says/index.html",
+    "icon": "offlineicon/simon-says/icon.png",
+    "category": "puzzle"
+  },
+  {
+    "id": "4",
+    "name": "Breakout",
+    "description": "Break all the bricks with a bouncing ball",
+    "url": "offline-games/breakout/index.html",
+    "icon": "offlineicon/breakout/icon.png",
+    "category": "arcade"
+  },
+  {
+    "id": "5",
+    "name": "Color Match",
+    "description": "Match the colors before time runs out",
+    "url": "offline-games/color-match/index.html",
+    "icon": "offlineicon/color-match/icon.png",
+    "category": "puzzle"
+  },
+  {
+    "id": "6",
+    "name": "Runner",
+    "description": "Jump over obstacles in this endless runner",
+    "url": "offline-games/runner/index.html",
+    "icon": "offlineicon/runner/icon.png",
+    "category": "action"
+  },
+  {
+    "id": "7",
+    "name": "Pong",
+    "description": "Classic paddle ball game",
+    "url": "offline-games/pong/index.html",
+    "icon": "offlineicon/pong/icon.png",
+    "category": "arcade"
+  },
+  {
+    "id": "8",
+    "name": "Whack a Mole",
+    "description": "Hit the moles as fast as you can",
+    "url": "offline-games/whack-a-mole/index.html",
+    "icon": "offlineicon/whack-a-mole/icon.png",
+    "category": "arcade"
+  }
+]

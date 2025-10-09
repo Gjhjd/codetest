@@ -1,0 +1,202 @@
+[
+  {
+    "id": "1",
+    "name": "Subway Surfers",
+    "description": "Run, dodge, and surf through subway tracks in this endless runner game",
+    "url": "https://html5.gamedistribution.com/rvvASMiM/1f80fb3de23a4d8c9cbe1e1c0ce18d64/index.html",
+    "icon": "https://img.gamedistribution.com/1f80fb3de23a4d8c9cbe1e1c0ce18d64-512x512.jpeg",
+    "category": "action"
+  },
+  {
+    "id": "2",
+    "name": "2048",
+    "description": "Join numbers and get to the 2048 tile in this addictive puzzle game",
+    "url": "https://html5.gamedistribution.com/f3e411f9e58c4a9191b0c9b6b3e5db94/index.html",
+    "icon": "https://img.gamedistribution.com/f3e411f9e58c4a9191b0c9b6b3e5db94-512x384.jpeg",
+    "category": "puzzle"
+  },
+  {
+    "id": "3",
+    "name": "Bubble Shooter",
+    "description": "Match and pop colorful bubbles in this classic arcade game",
+    "url": "https://html5.gamedistribution.com/6e0f62f41c3f428ea42fed5f87a5dcb2/index.html",
+    "icon": "https://img.gamedistribution.com/6e0f62f41c3f428ea42fed5f87a5dcb2-512x512.jpeg",
+    "category": "puzzle"
+  },
+  {
+    "id": "4",
+    "name": "Stack Ball",
+    "description": "Smash through platforms in this addictive 3D arcade game",
+    "url": "https://html5.gamedistribution.com/bb65344d29f74da1bd1f41500d8b1dc2/index.html",
+    "icon": "https://img.gamedistribution.com/bb65344d29f74da1bd1f41500d8b1dc2-512x512.jpeg",
+    "category": "arcade"
+  },
+  {
+    "id": "5",
+    "name": "Cut the Rope",
+    "description": "Feed candy to Om Nom in this physics-based puzzle game",
+    "url": "https://html5.gamedistribution.com/d9a8f370a3f54b99b5d4e3c8b3c9e2a1/index.html",
+    "icon": "https://img.gamedistribution.com/d9a8f370a3f54b99b5d4e3c8b3c9e2a1-512x512.jpeg",
+    "category": "puzzle"
+  },
+  {
+    "id": "6",
+    "name": "Temple Run",
+    "description": "Escape from ancient temple while avoiding obstacles",
+    "url": "https://html5.gamedistribution.com/e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2/index.html",
+    "icon": "https://img.gamedistribution.com/e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2-512x512.jpeg",
+    "category": "action"
+  },
+  {
+    "id": "7",
+    "name": "Candy Crush",
+    "description": "Match three or more candies to complete challenging levels",
+    "url": "https://html5.gamedistribution.com/a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6/index.html",
+    "icon": "https://img.gamedistribution.com/a1b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6-512x512.jpeg",
+    "category": "puzzle"
+  },
+  {
+    "id": "8",
+    "name": "Fruit Ninja",
+    "description": "Slice fruits and avoid bombs in this fast-paced action game",
+    "url": "https://html5.gamedistribution.com/b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7/index.html",
+    "icon": "https://img.gamedistribution.com/b2c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7-512x512.jpeg",
+    "category": "arcade"
+  },
+  {
+    "id": "9",
+    "name": "Angry Birds",
+    "description": "Launch birds to destroy pig fortresses in this physics game",
+    "url": "https://html5.gamedistribution.com/c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8/index.html",
+    "icon": "https://img.gamedistribution.com/c3d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8-512x512.jpeg",
+    "category": "action"
+  },
+  {
+    "id": "10",
+    "name": "Tetris",
+    "description": "Arrange falling blocks to clear lines in this classic puzzle game",
+    "url": "https://html5.gamedistribution.com/d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9/index.html",
+    "icon": "https://img.gamedistribution.com/d4e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9-512x512.jpeg",
+    "category": "puzzle"
+  },
+  {
+    "id": "11",
+    "name": "Flappy Bird",
+    "description": "Guide the bird through pipes in this challenging endless game",
+    "url": "https://html5.gamedistribution.com/e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0/index.html",
+    "icon": "https://img.gamedistribution.com/e5f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0-512x512.jpeg",
+    "category": "arcade"
+  },
+  {
+    "id": "12",
+    "name": "Snake",
+    "description": "Collect food and grow longer without hitting yourself",
+    "url": "https://html5.gamedistribution.com/f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1/index.html",
+    "icon": "https://img.gamedistribution.com/f6a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1-512x512.jpeg",
+    "category": "arcade"
+  },
+  {
+    "id": "13",
+    "name": "Crossy Road",
+    "description": "Cross busy roads and rivers in this endless hopper",
+    "url": "https://html5.gamedistribution.com/a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2/index.html",
+    "icon": "https://img.gamedistribution.com/a7b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2-512x512.jpeg",
+    "category": "action"
+  },
+  {
+    "id": "14",
+    "name": "Hill Climb Racing",
+    "description": "Drive through challenging terrains in this physics-based racing game",
+    "url": "https://html5.gamedistribution.com/b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3/index.html",
+    "icon": "https://img.gamedistribution.com/b8c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3-512x512.jpeg",
+    "category": "racing"
+  },
+  {
+    "id": "15",
+    "name": "Geometry Dash",
+    "description": "Navigate through geometric obstacles with perfect timing",
+    "url": "https://html5.gamedistribution.com/c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4/index.html",
+    "icon": "https://img.gamedistribution.com/c9d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4-512x512.jpeg",
+    "category": "action"
+  },
+  {
+    "id": "16",
+    "name": "Piano Tiles",
+    "description": "Tap the black tiles to the rhythm of music",
+    "url": "https://html5.gamedistribution.com/d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5/index.html",
+    "icon": "https://img.gamedistribution.com/d0e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5-512x512.jpeg",
+    "category": "music"
+  },
+  {
+    "id": "17",
+    "name": "Doodle Jump",
+    "description": "Jump higher and higher on platforms while avoiding monsters",
+    "url": "https://html5.gamedistribution.com/e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6/index.html",
+    "icon": "https://img.gamedistribution.com/e1f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6-512x512.jpeg",
+    "category": "arcade"
+  },
+  {
+    "id": "18",
+    "name": "Pac-Man",
+    "description": "Navigate mazes and eat pellets while avoiding ghosts",
+    "url": "https://html5.gamedistribution.com/f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7/index.html",
+    "icon": "https://img.gamedistribution.com/f2a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7-512x512.jpeg",
+    "category": "arcade"
+  },
+  {
+    "id": "19",
+    "name": "Solitaire",
+    "description": "Classic card game - arrange cards in descending order",
+    "url": "https://html5.gamedistribution.com/a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8/index.html",
+    "icon": "https://img.gamedistribution.com/a3b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8-512x512.jpeg",
+    "category": "card"
+  },
+  {
+    "id": "20",
+    "name": "Chess",
+    "description": "Play the timeless strategy board game",
+    "url": "https://html5.gamedistribution.com/b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9/index.html",
+    "icon": "https://img.gamedistribution.com/b4c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9-512x512.jpeg",
+    "category": "strategy"
+  },
+  {
+    "id": "21",
+    "name": "Minesweeper",
+    "description": "Uncover safe squares while avoiding hidden mines",
+    "url": "https://html5.gamedistribution.com/c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0/index.html",
+    "icon": "https://img.gamedistribution.com/c5d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0-512x512.jpeg",
+    "category": "puzzle"
+  },
+  {
+    "id": "22",
+    "name": "Sudoku",
+    "description": "Fill the 9x9 grid with numbers from 1 to 9",
+    "url": "https://html5.gamedistribution.com/d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1/index.html",
+    "icon": "https://img.gamedistribution.com/d6e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1-512x512.jpeg",
+    "category": "puzzle"
+  },
+  {
+    "id": "23",
+    "name": "Mahjong",
+    "description": "Match pairs of identical tiles to clear the board",
+    "url": "https://html5.gamedistribution.com/e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2/index.html",
+    "icon": "https://img.gamedistribution.com/e7f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2-512x512.jpeg",
+    "category": "puzzle"
+  },
+  {
+    "id": "24",
+    "name": "Bejeweled",
+    "description": "Swap gems to create matches of three or more",
+    "url": "https://html5.gamedistribution.com/f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3/index.html",
+    "icon": "https://img.gamedistribution.com/f8a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3-512x512.jpeg",
+    "category": "puzzle"
+  },
+  {
+    "id": "25",
+    "name": "Zuma",
+    "description": "Shoot colored balls to match groups and clear the path",
+    "url": "https://html5.gamedistribution.com/a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4/index.html",
+    "icon": "https://img.gamedistribution.com/a9b0c1d2e3f4a5b6c7d8e9f0a1b2c3d4-512x512.jpeg",
+    "category": "puzzle"
+  }
+]

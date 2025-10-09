@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Play amazing online and offline games - A modern gaming web app with PWA support">
+    <meta name="keywords" content="games, online games, offline games, free games, web games, PWA games">
+    <meta name="author" content="Gaming Web App">
+    <meta name="theme-color" content="#6366f1">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Gaming Web App - Online & Offline Games">
+    <meta property="og:description" content="Play amazing online and offline games">
+    <meta property="og:type" content="website">
+    
+    <title>Gaming Web App - Play Online & Offline Games</title>
+    
+    <!-- PWA Manifest -->
+    <link rel="manifest" href="manifest.json">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="icon-192.png">
+    <link rel="apple-touch-icon" href="icon-192.png">
+    
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="online.css">
+    <link rel="stylesheet" href="offline.css">
+</head>
+<body>
+    <!-- PWA Install Prompt -->
+    <div id="pwa-install-prompt" class="pwa-prompt hidden">
+        <div class="pwa-prompt-content">
+            <h3>🎮 Install Gaming App</h3>
+            <p>Install our app for better experience and offline gaming!</p>
+            <div class="pwa-buttons">
+                <button id="pwa-install-btn" class="btn-primary">Install</button>
+                <button id="pwa-dismiss-btn" class="btn-secondary">Later</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- Logo -->
+                <div class="logo">
+                    <h1>🎮 GameHub</h1>
+                </div>
+
+                <!-- Search Bar -->
+                <div class="search-container">
+                    <input type="text" id="search-input" class="search-input" placeholder="Search games...">
+                    <span class="search-icon">🔍</span>
+                </div>
+
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">
+                    <span class="theme-icon">🌙</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <div class="container">
+            <!-- Online/Offline Status -->
+            <div id="connection-status" class="connection-status">
+                <span class="status-indicator"></span>
+                <span class="status-text">Online</span>
+            </div>
+
+            <!-- Game Mode Tabs -->
+            <div class="game-mode-tabs">
+                <button id="online-tab" class="tab-btn active" data-mode="online">
+                    🌐 Online Games
+                </button>
+                <button id="offline-tab" class="tab-btn" data-mode="offline">
+                    📱 Offline Games
+                </button>
+            </div>
+
+            <!-- Category Filter -->
+            <div id="category-container" class="category-container">
+                <button class="category-btn active" data-category="all">All</button>
+            </div>
+
+            <!-- Recently Played Section -->
+            <div id="recent-games-section" class="games-section hidden">
+                <h2 class="section-title">🎯 Recently Played</h2>
+                <div id="recent-games-grid" class="games-grid"></div>
+            </div>
+
+            <!-- All Games Section -->
+            <div class="games-section">
+                <h2 class="section-title" id="games-title">🎮 All Games</h2>
+                <div id="games-grid" class="games-grid"></div>
+                <div id="loading-indicator" class="loading-indicator hidden">
+                    <div class="spinner"></div>
+                    <p>Loading more games...</p>
+                </div>
+                <div id="no-games-message" class="no-games-message hidden">
+                    <p>😔 No games found</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Game Viewer (Fullscreen Iframe) -->
+    <div id="game-viewer" class="game-viewer hidden">
+        <div class="game-viewer-header">
+            <button id="close-game-btn" class="viewer-btn close-btn">
+                ❌ Close
+            </button>
+            <h3 id="game-viewer-title" class="game-title">Game Title</h3>
+            <button id="fullscreen-btn" class="viewer-btn fullscreen-btn">
+                ⛶ Fullscreen
+            </button>
+        </div>
+        <iframe id="game-iframe" class="game-iframe" allowfullscreen></iframe>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 GameHub. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="index.js"></script>
+    <script src="online.js"></script>
+    <script src="offline.js"></script>
+    <script src="pwa-install.js"></script>
+</body>
+</html>

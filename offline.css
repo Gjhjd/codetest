@@ -1,0 +1,190 @@
+/* ===========================
+   OFFLINE GAMES SPECIFIC STYLES
+   =========================== */
+
+/* Offline Game Badge */
+.game-card.offline-game {
+    position: relative;
+}
+
+.game-card.offline-game::before {
+    content: '📱';
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(16, 185, 129, 0.9);
+    color: white;
+    padding: 5px 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    z-index: 1;
+    backdrop-filter: blur(10px);
+}
+
+/* Offline Mode Banner */
+.offline-mode-banner {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    color: white;
+    padding: 15px 20px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    animation: slideDown 0.3s ease;
+}
+
+.offline-mode-banner::before {
+    content: '📱';
+    font-size: 24px;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateY(-20px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Offline Games Container */
+.offline-games-container {
+    transition: opacity 0.3s ease;
+}
+
+/* Cached Indicator */
+.game-card.offline-game.cached {
+    border: 2px solid var(--success-color);
+}
+
+.game-card.offline-game.cached::after {
+    content: '✓ Cached';
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(16, 185, 129, 0.9);
+    color: white;
+    padding: 4px 10px;
+    border-radius: 6px;
+    font-size: 11px;
+    font-weight: 600;
+    backdrop-filter: blur(10px);
+}
+
+/* Download Progress Indicator (for future caching) */
+.game-card.offline-game.downloading {
+    opacity: 0.7;
+    position: relative;
+}
+
+.download-progress {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    background: var(--success-color);
+    transition: width 0.3s ease;
+}
+
+/* Offline Status Indicator on Cards */
+.game-card.offline-game .game-card-image {
+    border-bottom: 3px solid var(--success-color);
+}
+
+/* Available Offline Badge */
+.available-offline-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    background: var(--success-color);
+    color: white;
+    padding: 6px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 15px;
+}
+
+.available-offline-badge::before {
+    content: '✓';
+    font-weight: bold;
+}
+
+/* Offline Games Empty State */
+.offline-empty-state {
+    text-align: center;
+    padding: 60px 20px;
+    background: var(--card-bg);
+    border-radius: 15px;
+    border: 2px dashed var(--border-color);
+    margin: 20px 0;
+}
+
+.offline-empty-state h3 {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.offline-empty-state p {
+    color: var(--text-secondary);
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+/* Special styling for offline-only games */
+.game-card.offline-game.offline-only {
+    background: linear-gradient(135deg, rgba(16, 185, 129, 0.1) 0%, rgba(5, 150, 105, 0.1) 100%);
+}
+
+/* Storage Info */
+.storage-info {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 12px;
+    padding: 15px 20px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.storage-info-text {
+    font-size: 14px;
+    color: var(--text-secondary);
+}
+
+.storage-info-value {
+    font-weight: 600;
+    color: var(--primary-color);
+}
+
+/* Responsive adjustments for offline games */
+@media (max-width: 768px) {
+    .game-card.offline-game::before {
+        font-size: 12px;
+        padding: 4px 8px;
+        top: 8px;
+        right: 8px;
+    }
+
+    .game-card.offline-game.cached::after {
+        font-size: 10px;
+        padding: 3px 8px;
+        bottom: 8px;
+        left: 8px;
+    }
+
+    .offline-mode-banner {
+        font-size: 14px;
+    }
+
+    .storage-info {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
